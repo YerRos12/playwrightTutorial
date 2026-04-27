@@ -1,5 +1,6 @@
 from playwright.sync_api import Playwright, expect
 
+#My Variables
 URL = "https://symonstorozhenko.wixsite.com/website-1"
 EMAIL = "gabey12@hotmaill.com"
 PASSWORD = "test123456"
